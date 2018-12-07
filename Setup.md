@@ -10,3 +10,6 @@ Install scripts will be available in the future but for now you'll need to set s
 1) Install Java/OpenJDK 8
 2) Install avrdude from homebrew on macOS or from your distro's package manager on Linux
 3) Extract and run flashwerks.jar
+
+# AVR ISP
+In order to use a AVR ISP you'll need to install your ISP's drivers first. I recommend the Pololu USB AVR Porgrammer v2. It has support for Windows, macOS, and Linux and it even works with the Raspberry Pi. [https://www.pololu.com/product/3170/resources](https://www.pololu.com/product/3170/resources)
