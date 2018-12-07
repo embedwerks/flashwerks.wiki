@@ -13,3 +13,6 @@ Install scripts will be available in the future but for now you'll need to set s
 
 # AVR ISP
 In order to use a AVR ISP you'll need to install your ISP's drivers first. I recommend the Pololu USB AVR Porgrammer v2. It has support for Windows, macOS, and Linux and it even works with the Raspberry Pi. [https://www.pololu.com/product/3170/resources](https://www.pololu.com/product/3170/resources)
+
+# SiLabs USB to UART Drivers
+Some development boards, such as the ones manufactured by Adafruit, use a SiLabs CP210x USB to UART bridge for serial communication. This driver is not included when you install the Arduino IDE so you will need to download and install it from here: [https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers](https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers)
