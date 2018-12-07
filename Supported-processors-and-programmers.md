@@ -1,10 +1,10 @@
 The end goal of flashwerks is to support as many commonly available microprocessors and microcontrollers as possible. Here is what we currently support and plan on supporting in the future. 
 
-# Microprocessors/Microncontrollers
+# Microprocessors/Microcontrollers
 * atmega328p (Arduino UNO and derivatives)
 * atmega2560 (Arduino MEGA and derivatives)
 
-# Programmers
+# Programmers/Interfaces
 * Native/on-board USB to Serial
 * AVR ISP
 
@@ -13,5 +13,4 @@ The end goal of flashwerks is to support as many commonly available microprocess
 * nRF52840
 * ESP32
 * atsamd21
-* openocd
 * ST-Link v2
