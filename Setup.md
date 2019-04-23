@@ -1,5 +1,7 @@
 Install scripts will be available in the future but for now you'll need to set some stuff up manually. This guide will be updated as support for more boards and programmers are added. 
 
+EDIT 4/22/2019 - Scripts for setting up avrdude will be included in the next release. They will depend on certain prerequisites as well as default installation paths. 
+
 # Windows
 1) Install Java Runtime 8
 2) Install Arduino IDE (used for avrdude binary and global config file)
