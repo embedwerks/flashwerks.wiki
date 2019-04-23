@@ -9,8 +9,8 @@ The end goal of flashwerks is to support as many commonly available microprocess
 * AVR ISP
 
 # Future cores/programmers
-* nRF52832
+* nRF52832 (WIP, see https://github.com/embedwerks/openocd_nrf52)
 * nRF52840
 * ESP32
 * atsamd21
-* ST-Link v2
+* ST-Link v2 (WIP, see https://github.com/embedwerks/openocd_nrf52)
